@@ -5,7 +5,7 @@ go 1.27.3
 require (
 	github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.2
 	github.com/go-rod/rod v0.116.2
-	github.com/k3a/html2text v1.5.1
+	github.com/k3a/html2text v1.5.2
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.0.10
 )
